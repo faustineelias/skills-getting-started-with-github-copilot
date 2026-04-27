@@ -21,12 +21,24 @@ app.mount("/static", StaticFiles(directory=os.path.join(Path(__file__).parent,
 
 # In-memory activity database
 activities = {
-    # Existing activities...
-    "Chess Club": {...},
-    "Programming Class": {...},
-    "Gym Class": {...},
-    
-    # New sports activities
+    "Chess Club": {
+        "description": "Learn strategies and compete in chess tournaments",
+        "schedule": "Fridays, 3:30 PM - 5:00 PM",
+        "max_participants": 12,
+        "participants": ["michael@mergington.edu", "daniel@mergington.edu"]
+    },
+    "Programming Class": {
+        "description": "Learn programming fundamentals and build software projects",
+        "schedule": "Tuesdays and Thursdays, 3:30 PM - 4:30 PM",
+        "max_participants": 20,
+        "participants": ["emma@mergington.edu", "sophia@mergington.edu"]
+    },
+    "Gym Class": {
+        "description": "Physical education and sports activities",
+        "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
+        "max_participants": 30,
+        "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
     "Basketball Team": {
         "description": "Competitive basketball training and games",
         "schedule": "Tuesdays and Thursdays, 4:00 PM - 6:00 PM",
@@ -39,8 +51,6 @@ activities = {
         "max_participants": 22,
         "participants": []
     },
-    
-    # New artistic activities
     "Art Club": {
         "description": "Painting, drawing, and creative expression",
         "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
@@ -53,8 +63,6 @@ activities = {
         "max_participants": 20,
         "participants": []
     },
-    
-    # New intellectual activities
     "Debate Club": {
         "description": "Public speaking and argumentation skills",
         "schedule": "Thursdays, 3:30 PM - 4:30 PM",
